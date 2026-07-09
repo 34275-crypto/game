@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+}
+
+#board {
+    background-color: lightblue;
+    border-bottom: 20px solid rgb(6, 70, 4);
+}
+
+button  {
+    width: 160px;
+    height: 45px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    background-color: lightblue;
+    color: darkgreen;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: darkgreen;
+    color: lightgreen;
+}
